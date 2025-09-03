@@ -1,0 +1,52 @@
+@import "vars";
+@import "mixins";
+@import "modal";
+@import "toast";
+
+body {
+  font-family: system-ui, sans-serif;
+  background: $color-bg;
+  color: $color-text;
+  margin: 0;
+  padding: 0;
+}
+
+button {
+  cursor: pointer;
+  border: none;
+  border-radius: $radius;
+  padding: 0.6rem 1.2rem;
+  background: $color-primary;
+  color: #fff;
+  transition: $transition;
+
+  &:hover {
+    background: darken($color-primary, 8%);
+  }
+}
+
+input,
+textarea {
+  width: 100%;
+  padding: 0.6rem;
+  border: 1px solid #d1d5db;
+  border-radius: $radius;
+  margin-bottom: 1rem;
+  font-size: 1rem;
+
+  &:focus {
+    border-color: $color-primary;
+    outline: none;
+  }
+
+  &.is-error {
+    border-color: $color-error;
+  }
+}
+
+.error-msg {
+  color: $color-error;
+  font-size: 0.85rem;
+  margin-top: -0.5rem;
+  margin-bottom: 1rem;
+}
